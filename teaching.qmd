@@ -10,9 +10,11 @@ Beyond the classroom, I founded and direct the Violence and Policing Lab, which 
 
 ## Courses
 
+Each entry shows the latest semester taught.
+
 ::: {.course}
 [The Politics of Police and Prisons in the U.S.]{.course-title}<br>
-[University of Michigan · Fall 2023, Winter 2024, Winter 2025, Fall 2025, Fall 2026]{.course-terms}
+[University of Michigan · Fall 2026]{.course-terms}
 :::
 
 ::: {.course}
@@ -22,7 +24,7 @@ Beyond the classroom, I founded and direct the Violence and Policing Lab, which 
 
 ::: {.course}
 [Abolition in Theory and Practice]{.course-title}<br>
-[University of Michigan · Fall 2024, Winter 2026]{.course-terms}
+[University of Michigan · Winter 2026]{.course-terms}
 :::
 
 ::: {.course}

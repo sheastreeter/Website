@@ -232,9 +232,9 @@ research context) in the Streeter voice._
 - The CV and its LaTeX source now live in Dropbox: `Academic\CV and Bios\Latex CV\`
   (`Streeter_CV.tex` + `resume.cls`; compile with LuaLaTeX, TeX Live 2026 or newer). The
   `Streeter_CV.tex` in this repo is the October 2026 version and is out of date.
-- The CV page lists only the **latest** semester per course and the latest year per venue. The
-  Teaching page keeps the full list of semesters.
-- Added "Comparing Like with Like" (with Arica Schuett) to the Research and CV pages. The
+- The CV and Teaching pages list only the **latest** semester per course, and the CV page only the
+  latest year per venue.
+- Added "Comparing Like with Like" (Arica Schuett is first author) to the Research and CV pages. The
   numbers come from the Dec. 17, 2026 draft; check them against later drafts.
 
 **2026-12-18 — Search visibility fixes.**

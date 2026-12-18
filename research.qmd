@@ -100,7 +100,7 @@ I draw on an original dataset of 2,238 police killings and their aftermath, fiel
 ::: {.pub}
 [Comparing Like with Like: Protest Exposure and Democratic Vote Share in 2020]{.pub-title} [Working paper]{.pub-status}
 
-[Shea Streeter and Arica Schuett]{.pub-meta}
+[Arica Schuett and Shea Streeter]{.pub-meta}
 
 [Did the 2020 uprising change how counties voted? Studies often compare counties that protested with counties that did not, but those places had very different protest histories. Among the 1,495 counties with no prior protest, we find that a single uprising protest shifted the Democratic share of the two-party vote by an estimated 0.05 percentage points (95% CI −0.12 to 0.22).]{.pub-desc}
 :::
