@@ -8,9 +8,17 @@ My research explains how communities respond to state violence, and why those re
 ## Book project
 
 ::: {.pub}
-[Claiming Justice: Families and the Movement for Police Accountability]{.pub-title} [In progress]{.pub-status}
+[Claiming Justice: Families and the Demand for Police Accountability]{.pub-title} [In progress]{.pub-status}
 
-[This book explains why some police killings lead to protest while others do not by placing families at the center of the story. I argue that the decisions families make in the wake of police violence — whether to grieve privately or demand justice publicly — determine in part when personal loss becomes political mobilization. Drawing on the Police Killings and Protest (PKAP) dataset, interviews, and fieldwork, I develop and test a three-part theory of grievance, bandwidth, and broadcast. The project reveals that movements for police accountability have largely been borne on the efforts of grieving families, reshaping how we understand the Black Lives Matter movement and related mobilizations.]{.pub-desc}
+::: {.pub-desc}
+Why do some acts of state violence provoke public resistance while others do not? In 2015 and 2016, only about one in seven police killings in the United States prompted a protest. About one in three police killings of Black Americans drew a protest, compared with about one in twenty killings of White Americans. Yet most police killings of Black Americans also went unprotested. *Claiming Justice* seeks to explain both the racial protest gap and the variation in responses to police killings within racial groups.
+
+I argue that the movement for police accountability rests on the political agency of the families of those killed by police. Under a norm I call “family ownership,” relatives have the standing to decide whether and how to mobilize in their loved one’s name, and organizers typically defer to their wishes. Many families who do not protest still pursue accountability through litigation, appeals to the media, administrative complaints, and legislative advocacy. By examining this broader repertoire of family claims-making, I show that resistance to police violence is considerably more widespread than patterns of protest alone suggest.
+
+To explain why some families make claims on the state while others do not, I develop a theory of post-violence claims-making that identifies two necessary conditions. The first is “grievance,” the perception that an injustice has occurred for which the state bears responsibility. Even after losing a loved one to police violence, families differ in whether they believe the police were justified in their actions. I examine how racial differences in attributions of culpability and deference to police authority contribute to the racial protest gap. The second is “bandwidth,” the emotional, logistical, and social capacity to act on a grievance in the midst of loss. Grief and the practical demands of bereavement constrain that capacity, while support from organizers and other bereaved families can expand it.
+
+I draw on an original dataset of 2,238 police killings and their aftermath, fieldwork and interviews with organizers in five cities, and interviews with 37 relatives of 32 people killed by police. Together, this evidence speaks to a central tension in the study of political participation. The same act of state violence that moves families to challenge the state can also undermine their capacity to do so.
+:::
 :::
 
 ## Peer-reviewed articles
@@ -18,7 +26,7 @@ My research explains how communities respond to state violence, and why those re
 ::: {.pub}
 [Police Abuse or Just Deserts? Deservingness Perceptions and State Violence]{.pub-title}
 
-[Shea Streeter and Mackenzie Israel-Trummel]{.pub-meta}<br>
+[Mackenzie Israel-Trummel and Shea Streeter]{.pub-meta}<br>
 [Public Opinion Quarterly]{.pub-venue} 86, no. S1 (June 2022): 499–522.
 
 [Why do Americans demand justice after some acts of police violence but not others? In a survey experiment that randomizes the race and gender of a victim, we find that support for compensating the victim tracks perceived deservingness: it is highest for a White woman and lowest for a Black woman, and Black respondents are 58 percent more likely than White respondents to favor restitution. Whether the public treats state violence as an injustice to be remedied is bound up with race — a dynamic that helps explain why outwardly similar killings provoke such different demands for accountability.]{.pub-desc}
@@ -86,5 +94,5 @@ My research explains how communities respond to state violence, and why those re
 [Shea Streeter and Arica Schuett]{.pub-meta}<br>
 [Presented at the 2026 American Political Science Association Conference.]{.pub-meta}
 
-[Why did some U.S. counties mobilize during the 2020 racial-justice uprising while others did not? Merging the Crowd Counting Consortium's record of more than 10,000 protests with county-level data across all 3,100 U.S. counties, we introduce the concept of mobilization readiness — a community's prior experience with collective action. We find that earlier left-leaning protest activity strongly predicted Floyd-era demonstrations, while local rates of police killings did not.]{.pub-desc}
+[Why did some U.S. counties mobilize during the 2020 racial-justice uprising while others did not? Merging the Crowd Counting Consortium's record of more than 10,000 protests with county-level data across all 3,100 U.S. counties, we introduce the concept of mobilization readiness — a community's prior experience with collective action. We find that earlier left-leaning protest activity strongly predicted Floyd-era demonstrations.]{.pub-desc}
 :::

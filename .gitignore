@@ -15,4 +15,9 @@ Thumbs.db
 /data-src/*_raw.csv
 /data-src/private/
 
+# PKAP files and the old CV PDF: kept locally, withheld from the public repo (2026-12-18)
+/data/*.csv
+/Streeter_CV*.pdf
+/assets/*.pdf
+
 **/*.quarto_ipynb

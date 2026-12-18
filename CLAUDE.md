@@ -133,10 +133,9 @@ Built with OJS in a `.qmd` page. Ship in stages toward the full experience.
 - **Position:** Assistant Professor, Political Science, University of Michigan (President's
   Postdoctoral Fellow 2019–21). Ph.D. Stanford (2019); B.A. Notre Dame (2011).
 - **Agenda:** what determines civilian mobilization after incidents of state violence.
-- **Book:** *Private Tragedy, Public Movement: Families and the Demand for Police
-  Accountability* — why some police killings spark protest and others don't, centering
-  families; three-part theory of grievance, bandwidth, and broadcast; draws on PKAP,
-  interviews, and fieldwork.
+- **Book:** *Claiming Justice: Families and the Demand for Police Accountability* — why some
+  police killings spark protest and others don't, centering families; theory of two necessary
+  conditions, grievance and bandwidth; draws on PKAP, interviews, and fieldwork.
 - **Lab:** founder, **Violence and Policing Lab** (12 students).
 - **Key publications:** *Lethal Force in Black and White* (J. of Politics 2019); *Police
   Abuse or Just Deserts?* (POQ 2022, w/ Israel-Trummel); *Bringing Abolition In* (SSQ 2021,
@@ -228,6 +227,18 @@ research context) in the Streeter voice._
    teaching copy; add a headshot credit if needed.
 
 ## 12. Build progress log
+
+**2026-12-18 — Book title, theory, and abstract updated; CV PDF and PKAP files taken down.**
+- Book title is now *Claiming Justice: Families and the **Demand** for Police Accountability*
+  (supersedes "Movement"). The theory has two conditions, grievance and bandwidth; broadcast is
+  dropped. The research page now carries the full book abstract.
+- POQ article: authors listed in published order (Israel-Trummel, Streeter).
+- 2020 uprising paper: removed the claim that local police killings did not predict protest; the
+  Dec. 17, 2026 draft finds an association with protest onset, not persistence.
+- **CV PDF and PKAP CSVs removed** from the repo and the site at Shea's request. The CSVs stay in the
+  local `data/` folder and are git-ignored; do not re-add them without Shea's OK. To post a new
+  CV PDF, put it in `assets/`, restore `- assets/` under `resources:` in `_quarto.yml`, and
+  remove the `/assets/*.pdf` line from `.gitignore`.
 
 **2026-10-29 — Shea's text edits applied; data page withheld.**
 - Applied Shea's edits from `Desktop\sheastreeter-website-text.docx` to index/research/teaching/cv.
