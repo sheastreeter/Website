@@ -2,6 +2,10 @@
 pagetitle: "Shea Streeter — Political Scientist, University of Michigan"
 description: "Shea Streeter studies race, police violence, and the politics of protest and accountability."
 page-layout: full
+# Empty prefix keeps Quarto from adding "– Shea Streeter" after the name again.
+title-prefix: ""
+canonical-url: "https://sheastreeter.com/"
+include-in-header: _includes/structured-data.html
 ---
 
 ::: {.hero}
@@ -32,4 +36,4 @@ My earlier and ongoing work examines state violence and its political consequenc
 
 ## Background
 
-I hold a Ph.D. in Political Science from Stanford University and a B.A. in Anthropology from the University of Notre Dame. Before joining the Michigan faculty, I was a President's Postdoctoral Fellow at Michigan. You can find my publications on [Google Scholar](https://scholar.google.com/citations?user=q2j799YAAAAJ&hl=en){target="_blank"}, view my [CV](cv.qmd), or [reach me by email](#){.email-obf data-user="sashea" data-domain="umich.edu"}.
+I hold a Ph.D. in Political Science from Stanford University and a B.A. in Anthropology from the University of Notre Dame. Before joining the Michigan faculty, I was a President's Postdoctoral Fellow at Michigan. You can find my publications on [Google Scholar](https://scholar.google.com/citations?user=-pk50tgAAAAJ&hl=en){target="_blank"}, view my [CV](cv.qmd), or [reach me by email](#){.email-obf data-user="sashea" data-domain="umich.edu"}.

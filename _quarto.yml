@@ -37,13 +37,13 @@ website:
         href: cv.qmd
     right:
       - text: "Google Scholar"
-        href: "https://scholar.google.com/citations?user=q2j799YAAAAJ&hl=en"
+        href: "https://scholar.google.com/citations?user=-pk50tgAAAAJ&hl=en"
         target: _blank
   page-footer:
     background: light
     left: "© 2026 Shea Streeter"
     center: |
-      [Google Scholar](https://scholar.google.com/citations?user=q2j799YAAAAJ&hl=en){target="_blank"} ·
+      [Google Scholar](https://scholar.google.com/citations?user=-pk50tgAAAAJ&hl=en){target="_blank"} ·
       [Contact](#){.email-obf data-user="sashea" data-domain="umich.edu"}
     right: "University of Michigan"
 
@@ -55,4 +55,6 @@ format:
     toc: false
     smooth-scroll: true
     link-external-newwindow: true
+    # Tell search engines the https address is the main version of each page.
+    canonical-url: true
     include-after-body: _includes/email-obfuscation.html

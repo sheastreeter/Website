@@ -212,7 +212,7 @@ modern & bold; analysis language = R; contact = email link only; GitHub = `sheas
   Uses a custom `resume.cls` template class that is **not** in the folder, so recompiling
   the PDF is not currently possible; we render the HTML CV natively in Quarto and link the
   existing PDF. If Shea wants a regenerated PDF, obtain `resume.cls` first.
-- **Google Scholar:** https://scholar.google.com/citations?user=q2j799YAAAAJ&hl=en
+- **Google Scholar:** https://scholar.google.com/citations?user=-pk50tgAAAAJ&hl=en
   (wire into header/footer; ~142 citations as of 2025).
 
 _Placeholder copy for research/teaching/bio to be drafted from the CV + 2025 FAR (see §7
@@ -227,6 +227,16 @@ research context) in the Streeter voice._
    teaching copy; add a headshot credit if needed.
 
 ## 12. Build progress log
+
+**2026-12-18 — Search visibility fixes.**
+- Google Scholar links now point to the **public** profile (`user=-pk50tgAAAAJ`). The old ID
+  (`q2j799YAAAAJ`) is a second profile that returns 404 to signed-out visitors; do not use it.
+- Added canonical URLs (`canonical-url` in `_quarto.yml`; the homepage sets `https://sheastreeter.com/`).
+- Added schema.org data for Shea in `_includes/structured-data.html`, loaded by the homepage only.
+  Update it if Shea's title, affiliations, or profile links change.
+- Homepage sets `title-prefix: ""` so its title does not repeat the name.
+- `images/shea-streeter.jpg` resized from 2594 px (2 MB) to 960 px (128 KB). The full-size original
+  is `shea-streeter5.jpg` in the project root.
 
 **2026-12-18 — Book title, theory, and abstract updated; CV PDF and PKAP files taken down.**
 - Book title is now *Claiming Justice: Families and the **Demand** for Police Accountability*
