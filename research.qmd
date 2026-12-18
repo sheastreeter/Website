@@ -47,7 +47,7 @@ I draw on an original dataset of 2,238 police killings and their aftermath, fiel
 [Bringing Abolition In: Addressing Carceral Logics in Social Science Research]{.pub-title}
 
 [Jordie Davies, Jenn Jackson, and Shea Streeter]{.pub-meta}<br>
-[Social Science Quarterly]{.pub-venue} (August 2021).
+[Social Science Quarterly]{.pub-venue} 102, no. 7 (August 2021): 3095–3102.
 
 [Social science can unintentionally reproduce the carceral logics it studies, treating police and prisons as fixed features of social life. Drawing on Black feminist and abolitionist thought, we argue that taking abolition seriously as an analytic commitment reframes how scholars ask questions about crime, punishment, and the state, and we press researchers to examine how their own methods and institutions sustain carceral power. The essay grounds a broader commitment in my work: to study state violence on terms that center the people it harms rather than the systems that produce it.]{.pub-desc}
 
@@ -95,4 +95,12 @@ I draw on an original dataset of 2,238 police killings and their aftermath, fiel
 [Presented at the 2026 American Political Science Association Conference.]{.pub-meta}
 
 [Why did some U.S. counties mobilize during the 2020 racial-justice uprising while others did not? Merging the Crowd Counting Consortium's record of more than 10,000 protests with county-level data across all 3,100 U.S. counties, we introduce the concept of mobilization readiness — a community's prior experience with collective action. We find that earlier left-leaning protest activity strongly predicted Floyd-era demonstrations.]{.pub-desc}
+:::
+
+::: {.pub}
+[Comparing Like with Like: Protest Exposure and Democratic Vote Share in 2020]{.pub-title} [Working paper]{.pub-status}
+
+[Shea Streeter and Arica Schuett]{.pub-meta}
+
+[Did the 2020 uprising change how counties voted? Studies often compare counties that protested with counties that did not, but those places had very different protest histories. Among the 1,495 counties with no prior protest, we find that a single uprising protest shifted the Democratic share of the two-party vote by an estimated 0.05 percentage points (95% CI −0.12 to 0.22).]{.pub-desc}
 :::

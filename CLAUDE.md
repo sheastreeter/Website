@@ -228,6 +228,15 @@ research context) in the Streeter voice._
 
 ## 12. Build progress log
 
+**2026-12-18 — CV page matched to the December 2026 CV PDF; new working paper added.**
+- The CV and its LaTeX source now live in Dropbox: `Academic\CV and Bios\Latex CV\`
+  (`Streeter_CV.tex` + `resume.cls`; compile with LuaLaTeX, TeX Live 2026 or newer). The
+  `Streeter_CV.tex` in this repo is the October 2026 version and is out of date.
+- The CV page lists only the **latest** semester per course and the latest year per venue. The
+  Teaching page keeps the full list of semesters.
+- Added "Comparing Like with Like" (with Arica Schuett) to the Research and CV pages. The
+  numbers come from the Dec. 17, 2026 draft; check them against later drafts.
+
 **2026-12-18 — Search visibility fixes.**
 - Google Scholar links now point to the **public** profile (`user=-pk50tgAAAAJ`). The old ID
   (`q2j799YAAAAJ`) is a second profile that returns 404 to signed-out visitors; do not use it.
